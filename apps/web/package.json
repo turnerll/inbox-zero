@@ -162,7 +162,7 @@
     "tailwindcss": "3.4.17",
     "tsconfig": "workspace:*",
     "vite-tsconfig-paths": "^5.1.4",
-    "vitest": "2.1.8",
+    "vitest": "4.1.11",
     "vitest-mock-extended": "^2.0.2"
   },
   "engines": {
